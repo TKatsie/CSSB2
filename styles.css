@@ -1,0 +1,54 @@
+/* Styling for skip link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Navigation styling */
+nav {
+  display: inline-block;
+  width: 80%;
+}
+
+nav img {
+  width: 10%;
+}
+
+/* Commented out li styling */
+/* li {
+  display: inline;
+  margin-right: 20px;
+} */
+
+/* Grid styling */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 40%);
+  justify-content: space-between;
+  align-items: start;
+  row-gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+/* Flex styling */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+article {
+  margin: 20px;
+}
